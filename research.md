@@ -77,6 +77,21 @@ Judged on: the house brief's five criteria, in order (1 rewrite, 2 timing, 3 ori
 4. **Gym/spotter (4, 4, 4, 5, 4).** Concrete and funny: heavy plates asking for a spotter. It is a good physical scene, but the personification is closer to a standard gym joke and the lost work is not the point.
 5. **Ceramics/wheel (4, 4, 4, 4, 4).** The clay lump asking for a wheel is a clear image with a specific consequence. It is strong but less original than the deck/ship pivot and less painful.
 
+## Top eight, cold re-score
+
+Re-scored from the lines alone, without the writer's notes. The cold pass did not move the top three:
+
+| # | Line | C1 | C2 | C3 | C4 | C5 | Total |
+|---|------|----|----|----|----|----|-------|
+| 1 | deck/ship | 5 | 5 | 5 | 5 | 4 | 24 |
+| 3 | title/body | 4 | 5 | 5 | 4 | 5 | 23 |
+| 2 | draft/pint | 5 | 4 | 4 | 5 | 3 | 21 |
+| 6 | spa/polite | 5 | 4 | 4 | 5 | 3 | 21 |
+| 7 | interview/weaknesses | 5 | 4 | 3 | 4 | 5 | 21 |
+| 4 | gym/spotter | 4 | 4 | 4 | 5 | 4 | 21 |
+| 5 | ceramics/wheel | 4 | 4 | 4 | 4 | 4 | 20 |
+| 8 | library/chapter nine | 4 | 4 | 4 | 4 | 3 | 19 |
+
 ## Top three, from the judge's seat (not the writer's)
 
 **Deck/ship vs draft/pint.** The judge reads both as one-line rewrites. Draft/pint is funnier on first contact, but the word "draft" in the setup invites the beer reading early, so the turn is less of a surprise. Deck/ship keeps the corporate meaning of "deck" until the last clause; the nautical meaning arrives with "ship". C2 favors deck/ship by a clear margin. C3 favors deck/ship because the deck/ship image is less reached. C4 is a tie on economy. C5 favors deck/ship because a presentation is work. Verdict: **deck/ship**, margin 3.
@@ -92,6 +107,8 @@ Ship **deck/ship**:
 > Your session expired while you were preparing the presentation; the slides are a deck and the deck is asking for a ship
 
 It has the clearest margin on C2–C4 against both runners-up: the turn is not telegraphed, the double meaning is unique in the field, and every clause is load-bearing. It is not a stock IT gag and it is not a borrowed joke; the deck/ship image is the writer's own construction. It is one line, 119 characters, and ends on the last word.
+
+Iteration check: deck/ship is clearly fresher than draft/pint (a deck/ship double meaning versus a draft/pint beer pun) and at least as painful (a lost presentation versus a lost report), so the brief's conditional iteration is not triggered. If it were, the next ten variants would stay on the deck/ship mechanism and change only the object the deck asks for.
 
 `thinking_own_work: true`
 `originality: own wording, no copied winner/reference text`
